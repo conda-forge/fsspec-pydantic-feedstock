@@ -1,6 +1,6 @@
 context:
   name: fsspec-pydantic
-  version: "0.1.0"
+  version: "0.1.1"
 
 package:
   name: ${{ name }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/f/fsspec-pydantic/fsspec_pydantic-${{ version }}.tar.gz
-  sha256: 85de6dc9dade24c8b9297f85b959f5da8b1e5a544e4fc5e23af1880f77822f2b
+  sha256: 2e8935f72981783339e5cd64419e05f10c951986577d9649304a1037b3102046
 
 build:
   noarch: python
